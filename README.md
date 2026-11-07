@@ -139,3 +139,7 @@ and falsified on its own:
 Symmind Protocol was created by Ryan Scott. See
 [`docs/architecture.md`](docs/architecture.md) for the full architecture and
 its open questions.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE).
